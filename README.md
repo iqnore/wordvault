@@ -1,24 +1,29 @@
 # WordVault – Personal Vocabulary Manager
 
-WordVault is a personal vocabulary management web application built with **React** and **Vite**. It allows users to collect, organize, edit, and review English and German vocabulary in a simple and responsive interface.
+WordVault is a personal vocabulary management web application built with React and Vite. It helps users collect, organize, edit, and review English and German vocabulary in a simple and responsive interface.
 
 ## Live Demo
 
-Coming soon.
+https://wordvault-ilpy.netlify.app/
+
+## GitHub Repository
+
+https://github.com/iqnore/wordvault
 
 ## Features
 
 - Add English and German vocabulary with translations and example sentences.
 - Edit existing vocabulary entries.
-- Delete words with confirmation when necessary.
-- Mark words as **Learned** or **Learning**.
-- Search vocabulary by word or meaning.
+- Delete vocabulary entries.
+- Mark words as Learned or Learning.
+- Search words by vocabulary or meaning.
 - Filter words by language and learning status.
 - Track vocabulary statistics and learning progress.
 - Automatically save vocabulary using browser LocalStorage.
-- Export vocabulary as **JSON** and **CSV** files.
+- Export vocabulary as JSON and CSV files.
 - Automatically format example sentences with quotation marks.
 - Validate required fields before saving.
+- Provide feedback when quotation marks are entered manually.
 - Responsive interface for desktop and mobile devices.
 
 ## Technologies Used
@@ -31,6 +36,7 @@ Coming soon.
 - Browser LocalStorage
 - ESLint
 - Git and GitHub
+- Netlify
 
 ## Installation
 
@@ -39,7 +45,7 @@ Make sure Node.js and npm are installed.
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/iqnore/wordvault.git
    ```
 
 2. Navigate to the project directory:
@@ -90,6 +96,10 @@ ChatGPT was used as an AI development assistant throughout the project for:
 - Documentation preparation.
 
 The generated code was integrated into the project, reviewed, tested, and checked using ESLint.
+
+## Project Screenshot
+
+![WordVault application screenshot](screenshots/wordvault.png)
 
 ## Future Improvements
 
